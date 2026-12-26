@@ -19,4 +19,4 @@ node server.js
 Open your browser's extensions page, enable Developer Mode, and "Load unpacked"
 the `extension/` folder.
 
-<!-- updated: 2026-12-26 14:53:10 -->
+<!-- updated: 2026-12-26 21:25:27 -->
